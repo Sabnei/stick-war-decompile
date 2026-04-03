@@ -1,0 +1,9 @@
+** Giants do massive Damge to 
+--- RECORDSEPARATOR ---
+Castles.
+--- RECORDSEPARATOR ---
+** Giants do little damage to 
+--- RECORDSEPARATOR ---
+units, but have 
+--- RECORDSEPARATOR ---
+good knock back effect.

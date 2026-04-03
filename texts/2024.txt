@@ -1,0 +1,9 @@
+This land is ruled by wizards known to have spells 
+--- RECORDSEPARATOR ---
+that can stun infantry and other spells that 
+--- RECORDSEPARATOR ---
+summon minions to do their bidding. 
+--- RECORDSEPARATOR ---
+To win:
+--- RECORDSEPARATOR ---
+*Destroy the Magikill monument.

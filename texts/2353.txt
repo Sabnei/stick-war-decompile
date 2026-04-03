@@ -1,0 +1,5 @@
+Tip: remember to make archers. 
+--- RECORDSEPARATOR ---
+The swordwrath have little armour 
+--- RECORDSEPARATOR ---
+and so are weak to arrows.

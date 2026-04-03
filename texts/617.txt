@@ -1,0 +1,5 @@
+Hint: manual mining is 
+--- RECORDSEPARATOR ---
+twice as fast as 
+--- RECORDSEPARATOR ---
+automatic mining.

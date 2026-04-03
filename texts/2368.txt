@@ -1,0 +1,7 @@
+** SPACE to attack.
+--- RECORDSEPARATOR ---
+** Q to block.
+--- RECORDSEPARATOR ---
+** F to throw spear.
+--- RECORDSEPARATOR ---
+** WASD or Arrow keys to move.

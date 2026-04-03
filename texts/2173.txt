@@ -1,0 +1,11 @@
+The pause menu 
+--- RECORDSEPARATOR ---
+allows you to lower 
+--- RECORDSEPARATOR ---
+graphics quality and 
+--- RECORDSEPARATOR ---
+disable the glow 
+--- RECORDSEPARATOR ---
+effect if the game is 
+--- RECORDSEPARATOR ---
+running slow.

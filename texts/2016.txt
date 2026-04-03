@@ -1,0 +1,11 @@
+You have been ambushed by some natives. Hold 
+--- RECORDSEPARATOR ---
+them off until the sun sets.
+--- RECORDSEPARATOR ---
+To win:
+--- RECORDSEPARATOR ---
+*Survive 
+--- RECORDSEPARATOR ---
+until
+--- RECORDSEPARATOR ---
+ the sun sets.

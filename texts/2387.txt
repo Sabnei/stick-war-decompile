@@ -1,0 +1,5 @@
+** Spacebar: Attack
+--- RECORDSEPARATOR ---
+** Use: WASD or 
+--- RECORDSEPARATOR ---
+Arrow keys to move.

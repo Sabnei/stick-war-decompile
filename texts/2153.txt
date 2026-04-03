@@ -1,0 +1,7 @@
+The enemy are 
+--- RECORDSEPARATOR ---
+expected to attack 
+--- RECORDSEPARATOR ---
+at sunset. Prepare a 
+--- RECORDSEPARATOR ---
+defense!
